@@ -59,3 +59,64 @@
     #161b22
   );
 }
+
+.theme-doc-markdown h2 {
+  margin-top: 3rem;
+  padding-bottom: .55rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--ifm-color-primary) 35%, transparent);
+}
+
+.theme-doc-markdown table { display: table; width: 100%; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+.theme-doc-markdown th { background: color-mix(in srgb, var(--ifm-color-primary) 16%, var(--ifm-background-surface-color)); }
+.theme-doc-markdown tr:nth-child(even) { background: color-mix(in srgb, var(--ifm-color-primary) 4%, transparent); }
+
+.theme-doc-markdown ol { counter-reset: player-step; list-style: none; padding: 0; display: grid; gap: .7rem; }
+.theme-doc-markdown ol > li { counter-increment: player-step; position: relative; min-height: 48px; margin: 0; padding: .8rem 1rem .8rem 3.8rem; border: 1px solid var(--ifm-color-emphasis-200); border-radius: 10px; background: var(--ifm-background-surface-color); }
+.theme-doc-markdown ol > li::before { content: counter(player-step); position: absolute; left: .85rem; top: .68rem; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; color: white; background: var(--ifm-color-primary); font-weight: 800; }
+
+.skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .8rem; margin: 1rem 0; }
+.skill-card {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  border: 1px solid color-mix(in srgb, #ef4444 28%, transparent);
+  border-top: 3px solid #ef4444;
+  border-radius: 10px;
+  background: color-mix(in srgb, #ef4444 8%, var(--ifm-background-surface-color));
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+}
+.skill-card.active { border-color: color-mix(in srgb, #22c55e 28%, transparent); border-top-color: #22c55e; background: color-mix(in srgb, #22c55e 8%, var(--ifm-background-surface-color)); }
+.skill-card strong { display: block; color: #ef4444; margin-bottom: .25rem; }
+.skill-card strong span { font-size: .78em; font-weight: 800; }
+.skill-card.active strong { color: #22c55e; }
+.skill-card small { display: block; margin-top: .65rem; padding-top: .55rem; border-top: 1px solid var(--ifm-color-emphasis-200); color: var(--ifm-color-emphasis-700); font-weight: 700; }
+
+.recipe-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border: 1px solid color-mix(in srgb, #f59e0b 45%, transparent);
+  border-radius: 12px;
+  background: linear-gradient(135deg, color-mix(in srgb, #f59e0b 12%, var(--ifm-background-surface-color)), var(--ifm-background-surface-color));
+  box-shadow: 0 8px 24px rgba(0,0,0,.08);
+}
+.recipe-label { width: 100%; color: #f59e0b; font-size: .72rem; font-weight: 800; letter-spacing: .12em; }
+.recipe-card strong { padding: .35rem .6rem; border-radius: 7px; background: color-mix(in srgb, #f59e0b 13%, transparent); }
+.recipe-card b { color: var(--ifm-color-emphasis-500); }
+.craft-time { margin-left: auto; font-weight: 700; white-space: nowrap; }
+
+.player-note { display: flex; gap: .8rem; align-items: flex-start; margin: 1.2rem 0; padding: .9rem 1rem; border-radius: 10px; background: color-mix(in srgb, #22c55e 7%, var(--ifm-background-surface-color)); border: 1px solid color-mix(in srgb, #22c55e 28%, transparent); }
+.player-note > span { display: grid; place-items: center; flex: 0 0 26px; height: 26px; border-radius: 50%; color: white; background: #22c55e; font-weight: 900; }
+.player-note strong { display: inline-block; margin-bottom: .1rem; }
+.player-note.warning { background: color-mix(in srgb, #f59e0b 10%, var(--ifm-background-surface-color)); border-color: color-mix(in srgb, #f59e0b 40%, transparent); }
+.player-note.warning > span { background: #f59e0b; }
+
+.element-row { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
+.element-row img { width: 112px; height: 112px; object-fit: contain; padding: .5rem; border-radius: 16px; background: var(--ifm-background-surface-color); box-shadow: 0 8px 24px rgba(0,0,0,.1); }
+.element-hero { float: right; width: 150px; height: 150px; object-fit: contain; margin: 0 0 1rem 1.5rem; filter: drop-shadow(0 10px 18px rgba(0,0,0,.2)); }
+@media (max-width: 600px) {
+  .element-hero { float: none; display: block; margin: 0 auto 1rem; }
+  .craft-time { width: 100%; margin-left: 0; margin-top: .35rem; }
+}

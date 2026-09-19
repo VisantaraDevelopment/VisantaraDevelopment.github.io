@@ -2,30 +2,29 @@ import type { SidebarsConfig } from "@docusaurus/plugin-content-docs";
 
 const sidebars: SidebarsConfig = {
   tutorialSidebar: [
+    { type: "doc", id: "index", label: "🏠 Beranda" },
     {
-      type: "doc",
-      id: "index", // Merujuk ke docs/index.mdx
-      label: "🏠 Welcome Portal",
+      type: "category",
+      label: "📖 Panduan Forgery",
+      collapsed: false,
+      items: [
+        "systems/elements",
+        "systems/tiers",
+        "systems/essences",
+        "systems/forgery",
+      ],
     },
     {
       type: "category",
-      label: "🌿 Nature Series",
+      label: "⚔️ Item & Recipe",
       collapsed: false,
-      items: [
-        "nature-series/introduction",
-        {
-          type: "category",
-          label: "⚔️ Custom Items",
-          items: [
-            "nature-series/items/organic-blade",
-            "nature-series/items/molten-glove",
-            "nature-series/items/electric-wand",
-            "nature-series/items/frost-wand",
-            "nature-series/items/heart-of-the-earth",
-          ],
-        },
-        "nature-series/materials",
-      ],
+      items: ["items/ice", "items/fire", "items/water", "items/wind", "items/nature", "items/nature-materials"],
+    },
+    {
+      type: "category",
+      label: "🔥 World Event",
+      collapsed: false,
+      items: ["world-event/overview", "world-event/joining", "world-event/rules", "world-event/bedrock"],
     },
   ],
 };
