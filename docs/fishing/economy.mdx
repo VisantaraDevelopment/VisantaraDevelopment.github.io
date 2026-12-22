@@ -1,0 +1,47 @@
+---
+title: Ekonomi dan Entropy
+---
+
+# Ekonomi dan Entropy
+
+## Tier, uang, dan XP
+
+Uang penjualan, XP mancing, dan Entropy adalah hasil yang berbeda. **XP mancing bukan XP level Minecraft**. Entropy dipakai untuk progres fitur Fishing, termasuk crafting augment.
+
+| Tier | Harga dasar jual | Entropy tangkapan | XP mancing tangkapan | Entropy gutting dasar |
+|---|---:|---:|---:|---:|
+| Bronze | 40 | 40 | 75 | 20 |
+| Silver | 120 | 70 | 150 | 60 |
+| Gold | 350 | 120 | 300 | 150 |
+| Diamond | 1.200 | 200 | 700 | 200 |
+| Platinum | 4.000 | 425 | 1.700 | 800 |
+| Mythical | 15.000 | 1.500 | 7.500 | Tidak ditetapkan di tabel gutting |
+
+Nilai dasar dapat berubah karena modifier. Ikan special memiliki pengali jual **1,5×**; rotasinya diatur dengan `ChangeTime: 360`. Jangan menganggap semua ikan selalu mendapat bonus ini.
+
+Angka peluang tier dalam konfigurasi merupakan parameter tangkapan plugin, bukan persentase final yang bisa langsung dijumlahkan sebagai tabel peluang. Gunakan Codex dan tooltip untuk syarat tiap tangkapan.
+
+## Fish Shop dan Fish Bag
+
+Buka **Fish Shop**, masukkan ikan yang ingin dijual, lalu tutup menu untuk menjualnya. Periksa pesan jumlah ikan dan uang yang diperoleh. Jangan memasukkan tangkapan yang masih diperlukan [delivery](./deliveries.mdx).
+
+**Fish Bag** dipakai untuk menyimpan tangkapan. Periksa isi tas sebelum menjual atau menyerahkan pesanan; menyimpan di tas tidak sama dengan menjualnya.
+
+## Scales: timbang dengan risiko
+
+Menimbang dapat meningkatkan atau mengurangi nilai ikan. Pilih risiko sebelum memproses; hasil untung tidak dijamin.
+
+| Pilihan | Peluang untung dasar | Perubahan uang |
+|---|---:|---:|
+| Low Risk | 70% | 20% |
+| Medium Risk | 60% | 40% |
+| High Risk | 50% | 60% |
+| Extreme Risk | 40% | 80% |
+
+Augment **Trophy** memengaruhi peluang untung. Jika hanya ingin uang tanpa risiko timbangan, jual melalui Fish Shop.
+
+## Gutting dan Entropy
+
+Masukkan ikan yang boleh dikonsumsi ke `/fish gut`. Gutting menukar ikan menjadi Entropy, sehingga ikan tersebut tidak tersedia lagi untuk dijual atau dikirim sebagai pesanan.
+
+**Better Gutting** dan **Precision Cutting** membantu hasil pengolahan. Entropy Crystal merupakan item Fishing tersendiri; gunakan item asli dari fitur Fishing, bukan item preview resource pack yang hanya mirip bentuknya.

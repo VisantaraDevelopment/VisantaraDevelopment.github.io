@@ -5,14 +5,27 @@ sidebar_position: 3
 
 # Aturan Arena dan Rejoin
 
-- Fly dan teleport tidak dapat digunakan.
-- Pemain tidak dapat keluar dari arena selama pertarungan.
-- Totem of Undying, Ender Pearl, dan Chorus Fruit tidak dapat digunakan.
-- PvP tidak aktif; inventory dan item tetap aman.
+- Fly dan teleport umum dibatasi selama berada di arena.
+- **Totem of Undying, Ender Pearl, Chorus Fruit, dan Elytra** tidak dapat digunakan.
+- Command arena memakai whitelist perintah dungeon. Jangan mengandalkan `/home`, `/spawn`, atau `/back` untuk keluar.
+- Baca konfirmasi masuk dan rejoin sebelum menyetujui biaya.
 
-## Rejoin
+## Masuk pertama dan rejoin setelah mati
 
-- Jika terputus atau logout, tersedia **3 menit** untuk rejoin gratis satu kali.
-- Setelah mati, tersedia maksimal **satu rejoin** menggunakan Gems.
-- Biaya Gems mengikuti balance terbaru dan ditampilkan pada GUI sebelum dibayar.
-- Rejoin hanya tersedia selama event masih aktif.
+Masuk pertama gratis. Setelah mati, tersedia maksimal **3 rejoin berbayar** selama event masih aktif. Biaya memakai balance dengan rumus basis **500**, pengali **1,5** tiap kematian berikutnya:
+
+| Rejoin setelah mati | Biaya dasar |
+|---|---:|
+| Pertama | 500 |
+| Kedua | 750 |
+| Ketiga | 1.125 |
+
+Nilai pada GUI konfirmasi adalah biaya yang perlu diperiksa sebelum membayar. Rejoin bukan pembayaran Gems seperti panduan lama.
+
+## Putus koneksi
+
+Jendela reconnect World Boss adalah **120 detik**. Pengaturan khusus Bedrock memberi **240 detik**. Kontribusi damage tersimpan sementara, tetapi pemain yang masih disconnect tidak memenuhi syarat reward.
+
+Kembali ke server lalu ikuti prompt rejoin. Jika prompt perlu dibuka lagi, gunakan akses menu/NPC yang disediakan server. Rejoin hanya dapat dilakukan selama event aktif dan syaratnya masih terpenuhi.
+
+Keluar sengaja tidak sama dengan disconnect. Jangan meninggalkan event sebelum reward diproses.
